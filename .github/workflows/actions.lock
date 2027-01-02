@@ -14,7 +14,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'hyperpolymath/deed-ecosystem@main'
         - 'hyperpolymath/k9-ecosystem@main'
-    '.github/workflows/guix-nix-policy.yml':
+    '.github/workflows/guix-policy.yml':
         - 'actions/checkout@v7.0.1'
     '.github/workflows/hypatia-scan.yml':
         - 'metadatastician/standards@4fb583bb942612809c1db3b050d90b1aec7dff19'
